@@ -1,0 +1,21 @@
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\obj\Debug\Interop.ORACONFIGLib.dll
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.ResolveComReference.cache
+D:\Programmin Advice\Project 19\DVLD\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll.config
